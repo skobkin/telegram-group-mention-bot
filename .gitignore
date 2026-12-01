@@ -1,2 +1,9 @@
 /.idea
 /*.sqlite
+/*.sqlite-shm
+/*.sqlite-wal
+/bot
+/.env
+/telegram-group-mention-bot
+/bin/
+/dist/
